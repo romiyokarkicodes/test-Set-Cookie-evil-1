@@ -1,0 +1,9 @@
+[submodule "evil"]
+    path = evil
+    url = http://169.254.169.254/latest/meta-data/
+[submodule "internal"]
+    path = internal
+    url = http://metadata.google.internal/computeMetadata/v1/
+[submodule "localhost"]
+    path = localhost
+    url = http://127.0.0.1:8080/
